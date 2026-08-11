@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans', sans-serif;
+  --font-serif: 'DM Serif Display', serif;
+  --font-mono: 'DM Mono', monospace;
+
+  --color-bg: #0d0f14;
+  --color-surface: #161920;
+  --color-surface-2: #1e2229;
+  --color-border: #2a2f3a;
+  --color-accent: #e8673c;
+  --color-accent-hover: #d4552a;
+  --color-text: #f0f2f5;
+  --color-text-muted: #8b91a0;
+  --color-text-dim: #555d6e;
+  --color-success: #34c97a;
+  --color-error: #e85c5c;
+  --color-warning: #e8a83c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #0d0f14;
+  color: #f0f2f5;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2f3a;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3a4050;
+}
+
+input, textarea {
+  outline: none;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #555d6e;
+}
